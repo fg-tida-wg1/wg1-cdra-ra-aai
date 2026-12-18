@@ -154,6 +154,9 @@ able to answer, from the package alone:
 - Is the verdict bound offline to the action, the policy set version and the
   engine, and reproducible by a party holding the engine version and the
   policy set?
+- Does the record of the decision show what evidence was appraised, what
+  was missing, stale, negative or incomplete, and which verdict followed,
+  recorded separately from the original attestation result?
 - If verification of any of the above cannot be completed, is the default
   outcome to **deny** the action rather than to allow it?
 
