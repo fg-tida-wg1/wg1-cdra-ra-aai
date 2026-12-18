@@ -74,6 +74,9 @@ Authors
     * - <John Smith>
       - <Organization / Company>
       - <john.smith@example.com>
+   * - Eshaan Jain
+     - Independent Researcher
+     - eshaanjain26@gmail.com
 
 Keywords
 --------
