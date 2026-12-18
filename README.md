@@ -8,8 +8,8 @@ for agentic AI, identifying core challenges and gaps, and mapping existing
 standards (IETF, TCG) to the needs of AI-agent attestation.
 
 **Read it online:**
-📄 **[Web page](https://fg-tida.github.io/wg1-ra-aai/)** ·
-📥 **[PDF](https://fg-tida.github.io/wg1-ra-aai/specification.pdf)**
+📄 **[Web page](https://fg-tida-wg1.github.io/wg1-ra-aai/)** ·
+📥 **[PDF](https://fg-tida-wg1.github.io/wg1-ra-aai/specification.pdf)**
 
 > **Status:** Draft (v0.1) — work in progress. Sections currently contain author
 > notes marked *[Author: …]* to be filled in.
