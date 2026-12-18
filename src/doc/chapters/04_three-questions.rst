@@ -177,6 +177,15 @@ an empty input, because every assertion it made was vacuously true. Both belong
 to the same class: the check ran, and it reported success while checking
 nothing.
 
+A relying-party decision should leave a record that can be appraised later.
+That record states what evidence was appraised, what was missing, stale or
+negative, and which verdict followed. The original attestation result and
+the qualified reliance decision are recorded separately: a valid result does
+not by itself establish that reliance was justified, and a refusal to rely
+does not rewrite the result. Attribution is unchanged in either case.
+Missing, stale or negative evidence is recorded as such; it is not recorded
+as a pass.
+
 **Container and canonicalisation.** Two consequences of the properties above are
 worth stating, because a profile inherits them whether it addresses them or not.
 
