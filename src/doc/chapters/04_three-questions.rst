@@ -262,6 +262,31 @@ pass, because the absence of change evidence is indistinguishable from an
 unreported change.
 
 
+**Sufficiency of the receiving decision basis.** Freshness and applicability
+of an Attestation Result should remain distinguishable from the sufficiency
+of the decision basis that relies on it. For a declared receiving use, where
+a dependency or use condition material to that use under the applicable
+policy is not established within the result's scope — including a dependency
+the policy does not enumerate — the affected reliance should be qualified,
+and reassessment directed to the relevant evidence source or receiving frame.
+The original Attestation Result and the qualified reliance are separate
+records: the qualification names the receiving use, the dependency that is
+not established, and the stopping condition, so that a third party can
+re-run why reliance was narrowed. Preserve the original result, unaffected
+support and unresolved limits, with a bounded outcome or stopping condition
+within the useful response window. This identifies a receiving-side
+responsibility; it leaves Evidence appraisal, Attestation Result production,
+and the Relying Party's authorised disposition with their existing owners.
+Existing mechanisms can implement the responsibility; a separate runtime is
+not a precondition for the comparison.
+
+*Attribution: the sufficiency distinction and the qualification and
+requalification sequence follow the Ecosystem Awareness architecture
+proposed by dakleyer in the PR discussion of 27 November 2026; this wording
+is a condensation for the chapter and records no adoption of that
+architecture.*
+
+
 Research Gaps
 -------------
 
