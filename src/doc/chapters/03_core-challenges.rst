@@ -9,7 +9,7 @@ RA Core Challenges
    *[Author: introduce and describe the core challenges of remote attestation
    for AI agents.]*
 
-   Models served by a third party
+Models served by a third party
 ------------------------------
 
 Many agents call a model that another company serves through an API. The
